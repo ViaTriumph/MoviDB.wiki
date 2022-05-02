@@ -13,6 +13,8 @@ Welcome to the MoviDB wiki!
 - [ ] Add authentication
 - [ ] Add Favorite feature
 
+## Core
+- [ ] Add navigator module
 
 ## Testing
 - [ ] Unit testing init
