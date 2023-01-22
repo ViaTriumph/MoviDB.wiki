@@ -18,6 +18,7 @@ Welcome to the MoviDB wiki!
 - [ ] Use navigationx
 - [ ] Modularize
 - [ ] Caching
+- [ ] Use custom UI widgets
 
 ## Testing
 - [ ] Unit testing init
