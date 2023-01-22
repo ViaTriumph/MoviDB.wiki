@@ -38,3 +38,4 @@ Welcome to the MoviDB wiki!
 - [ ] Integrate detekt
 - [ ] Jacoco integration
 - [ ] Integrate leakcanary
+- [ ] Add CI to run code for every push (Test cases as well)
