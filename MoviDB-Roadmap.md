@@ -15,6 +15,9 @@ Welcome to the MoviDB wiki!
 
 ## Core
 - [ ] Add navigator module
+- [ ] Use navigationx
+- [ ] Modularize
+- [ ] Caching
 
 ## Testing
 - [ ] Unit testing init
