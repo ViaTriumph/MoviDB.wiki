@@ -4,14 +4,16 @@ Welcome to the MoviDB wiki!
 
 ## UI
 - [ ] Update to material design
-- [ ] Use collapsable toolbar
-- [ ] Use fragment transistion animations
+- [ ] Use a collapsable toolbar
+- [ ] Use fragment transition animations
 
 ## Feature
 - [ ] Add Reminders use case
-- [ ] Add reviews to details page
+- [ ] Add reviews to the details page
 - [ ] Add authentication
 - [ ] Add Favorite feature
+- [ ] Add search filter feature
+- [ ] Add StorageManager feature. 
 
 ## Core
 - [ ] Add navigator module
